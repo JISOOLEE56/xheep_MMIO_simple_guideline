@@ -173,6 +173,12 @@
             length:  0x00010000
             is_included: "no"
         }
+        simple_counter: {
+            offset:  0x000C0000
+            length:  0x00010000
+            is_included: "yes"
+        }
+
     }
 
     flash_mem: {

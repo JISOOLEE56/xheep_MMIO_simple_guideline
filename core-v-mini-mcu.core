@@ -40,6 +40,7 @@ filesets:
     - x-heep:ip:obi_fifo
     - x-heep:ip:pdm2pcm
     - x-heep:ip:serial_link_xheep_wrapper
+    - x-heep:ip:simple_counter
     - esl_epfl:ip:obi_spi_slave
     - x-heep:ip:w25q128jw_controller
     files:
@@ -93,6 +94,7 @@ filesets:
     - hw/system/pad_control/pad_control.vlt
     - hw/system/x_heep_system.vlt
     - hw/ip/serial_link_xheep_wrapper/serial_link_xheep_wrapper.vlt
+    - hw/ip/simple_counter/simple_counter.vlt
     file_type: vlt
 
   rtl-fpga:

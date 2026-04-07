@@ -586,6 +586,20 @@ module peripheral_subsystem
   assign i2s_rx_valid_o   = 1'b0;
 % endif
 
+
+% if user_peripheral_domain.contains_peripheral('simple_counter'):
+  simple_counter #(
+      .reg_req_t(reg_pkg::reg_req_t),
+      .reg_rsp_t(reg_pkg::reg_rsp_t)
+  ) simple_counter_i (
+      .clk_i(clk_cg),
+      .rst_ni,
+      .reg_req_i(peripheral_slv_req[core_v_mini_mcu_pkg::SIMPLE_COUNTER_IDX]),
+      .reg_rsp_o(peripheral_slv_rsp[core_v_mini_mcu_pkg::SIMPLE_COUNTER_IDX])
+  );
+% else:
+  assign peripheral_slv_rsp[core_v_mini_mcu_pkg::SIMPLE_COUNTER_IDX] = '0;
+% endif
   
 % if user_peripheral_domain.contains_peripheral('uart'):
 

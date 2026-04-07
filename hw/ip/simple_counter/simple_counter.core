@@ -1,0 +1,19 @@
+CAPI=2:
+
+name: "x-heep:ip:simple_counter"
+description: "x-heep and example counter"
+
+# first, this is just for a test
+
+
+
+filesets:
+  files_rtl:
+    files:
+    - rtl/simple_counter.sv
+    file_type: systemVerilogSource
+
+targets:
+  default:
+    filesets:
+    - files_rtl

@@ -38,6 +38,7 @@ from x_heep_gen.peripherals.user_peripherals import (
     PDM2PCM,
     I2S,
     UART,
+    simple_counter,
 )
 
 
@@ -86,6 +87,7 @@ def config():
     user_peripheral_domain.add_peripheral(SPI2(0x00050000))
     user_peripheral_domain.add_peripheral(I2S(0x00070000))
     user_peripheral_domain.add_peripheral(UART(0x00080000))
+    user_peripheral_domain.add_peripheral(simple_counter(0x000C0000))
 
     # Add the peripheral domains to the system
     system.add_peripheral_domain(base_peripheral_domain)
